@@ -1,6 +1,8 @@
 # 相机标定
 
-[在线生成标定板](https://calib.io/pages/camera-calibration-pattern-generator)
+- Ubuntu 22.04
+- ROS2 Humble
+- [在线生成标定板](https://calib.io/pages/camera-calibration-pattern-generator)
 
 ## 1. 安装相机标定包
 
